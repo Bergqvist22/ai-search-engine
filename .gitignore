@@ -1,0 +1,60 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# === Node / Vite (Frontend) ===
+client/node_modules/
+client/dist/
+client/.vite/
+client/.env.local
+client/.DS_Store
+
+# === Python / Flask (Backend) ===
+aiengine/
+server/__pycache__/
+server/*.pyc
+server/.env
+server/.DS_Store
+
+# === IDE / Systemfiler ===
+.vscode/
+.idea/
+*.log
+.DS_Store
+Thumbs.db
+
+# === Environment / Build ===
+.env
+*.egg-info/
+build/
+dist/
+
+# === OS & Editor temp ===
+*~
+*.swp
+*.swo
+
+# === Optional: Docker (if used) ===
+docker-compose.override.yml
+*.pid
