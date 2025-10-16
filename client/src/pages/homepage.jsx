@@ -3,6 +3,7 @@ import NavBar from "../components/navBar";
 function Homepage() {
     return (
         <main>
+            
         <NavBar />
         <Footer />
         </main>

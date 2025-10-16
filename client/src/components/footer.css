@@ -1,12 +1,24 @@
-
+.footer {
+    position: fixed;
+    left: 0%;
+    right: 0%;
+    bottom: 0%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: #f9f9f9;
+}
 .footer_container {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    display: flex;
+    flex-wrap: wrap;
+    width : 80%;
     gap: 2rem;
     align-items: bottom;
     justify-content: center;
     align-items: center;
-    background-color: #f1f1f1;
+    background-color: rgb(32, 30, 30);
     padding: 20px;
 }
 .footer_colomn {
