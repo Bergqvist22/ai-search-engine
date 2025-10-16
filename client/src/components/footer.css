@@ -1,0 +1,22 @@
+
+.footer_container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    align-items: bottom;
+    justify-content: center;
+    align-items: center;
+    background-color: #f1f1f1;
+    padding: 20px;
+}
+.footer_colomn {
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem
+}
+.footer_bottom {
+    text-align: center;
+    margin-top: 1,25rem;
+    padding: 1rem;
+}
