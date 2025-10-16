@@ -6,7 +6,8 @@ function App() {
 
   return (
     <>
-        <Homepage />
+    <div><Homepage /></div>
+   
     </>
   )
 }

@@ -13,3 +13,10 @@
   background-color: #f9f9f9;
   box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
 }
+
+html, body, #root {
+  background-color: rgb(32, 30, 30);
+  height: 100%;
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
