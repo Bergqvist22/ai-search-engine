@@ -15,13 +15,12 @@ export default function NavBar() {
       <Tabs
         value={value}
         onChange={handleChange}
-        textColor="secondary"
-        indicatorColor="secondary"
+        textColor="inherit"
+        indicatorColor="none"
         aria-label="secondary tabs example"
       >
-        <Tab value="one" label="Item One" sx={{ mx: 10, color: 'white', fontSize: '1.2rem' }} />
-        <Tab value="two" label="Item Two" sx={{ mx: 10, color: 'white', fontSize: '1.2rem' }} />
-        <Tab value="three" label="Item Three" sx={{ mx: 10, color: 'white', fontSize: '1.2rem' }} />
+        <Tab value="one" label="Log In" sx={{ mx: 10, color: 'white', fontSize: '1.2rem' }} />
+        <Tab value="two" label="Start chat" sx={{ mx: 10, color: 'white', fontSize: '1.2rem' }} />
       </Tabs>
     </Box>
   );

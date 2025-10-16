@@ -1,7 +1,15 @@
-
 .nav-bar-box {
     display: flex;
     justify-content: center;
     margin-top: 40px;
     
+}
+
+.MuiTab-root {
+  color: #ff9800; 
+  transition: color 0.4s;
+}
+
+.MuiTab-root:hover {
+  color: #ff9800; 
 }
