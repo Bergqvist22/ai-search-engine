@@ -1,9 +1,10 @@
 import Footer from "../components/footer";
-
+import NavBar from "../components/navBar";
 function Homepage() {
     return (
         <main>
-            <Footer />
+        <NavBar />
+        <Footer />
         </main>
     );
 }
