@@ -1,6 +1,17 @@
 .orb-container {
   position: relative;
-  z-index: 0;
   width: 100%;
   height: 100%;
+  /* ...existing orb styles ... */
+}
+
+.orb-content {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none; /* make orb visuals clickable pass-through; set to auto if you need interaction */
+  z-index: 2;
+  text-align: center;
 }
