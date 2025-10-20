@@ -1,3 +1,5 @@
+import "./informationBox.css";
+
 function InformationBox () {
   return (
     <div>
