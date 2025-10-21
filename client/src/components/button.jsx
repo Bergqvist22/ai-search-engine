@@ -2,8 +2,8 @@ import * as React from 'react';
 import Tabs from '@mui/material/Tabs';
 import Tab from '@mui/material/Tab';
 import Box from '@mui/material/Box';
-import './navBar.css';
-export default function NavBar() {
+import './button.css';
+export default function Button() {
   const [value, setValue] = React.useState('one');
 
   const handleChange = (event, newValue) => {

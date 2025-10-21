@@ -10,8 +10,3 @@ main {
   position: relative;
 }
 
-.orb {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}

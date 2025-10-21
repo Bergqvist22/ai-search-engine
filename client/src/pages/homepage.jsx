@@ -1,5 +1,5 @@
 import Footer from "../components/footer";
-import NavBar from "../components/navBar";
+import Button from "../components/button";
 import InformationBox from "../components/informationBox";
 import Orb from '../components/orb';
 import './homepage.css';
@@ -7,12 +7,9 @@ import './homepage.css';
 function Homepage() {
   return (
     <div className="page-container">
-      <header>
-        <NavBar />
-      </header>
 
       <main>
-        <div style={{ width: '100%', height: '600px', position: 'relative' }}>
+        <div style={{ width: '100%', height: '100%', position: 'relative' }}>
           <Orb
             hoverIntensity={0.5}
             rotateOnHover={true}
