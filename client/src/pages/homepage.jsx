@@ -1,5 +1,5 @@
 import Footer from "../components/footer";
-import Button from "../components/button";
+import ChatButton from "../components/button";
 import InformationBox from "../components/informationBox";
 import Orb from '../components/orb';
 import './homepage.css';
@@ -7,7 +7,6 @@ import './homepage.css';
 function Homepage() {
   return (
     <div className="page-container">
-
       <main>
         <div style={{ width: '100%', height: '100%', position: 'relative' }}>
           <Orb
@@ -16,11 +15,16 @@ function Homepage() {
             hue={0}
             forceHoverState={false}
           >
-            <InformationBox />
+            <div className="content-wrapper">
+              <InformationBox />
+              <div className="buttons-container">
+              <ChatButton text="Chat" />
+              <ChatButton text="LogIn" />
+              </div>
+            </div>
           </Orb>
         </div>
       </main>
-
       <Footer />
     </div>
   );
