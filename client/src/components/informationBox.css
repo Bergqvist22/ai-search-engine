@@ -1,5 +1,7 @@
 .info-box-header {
-    font-size: 2rem;
+    font-size: 40px;
+    margin-bottom: 70px;
+    font-family: monospace;
     color: white;
     display: flex;
     justify-content: center;
@@ -8,7 +10,11 @@
 }
 
 .info-box-text {
-    font-size: 1.2rem;
+    
+    height: 80px;
+    width: 420px;
+    font-size: 20px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
     color: white;
     display: flex;
     justify-content: center;

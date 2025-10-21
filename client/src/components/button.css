@@ -1,0 +1,18 @@
+/* button.css */
+.button {
+  width: 140px;
+  color: #0ff !important;
+  border-color: #0ff !important;
+  background: #111 !important;
+  transition: all 0.4s ease !important;
+  pointer-events: auto;
+}
+
+/* stronger hover selector that beats MUI’s generated hover */
+.MuiButton-root.button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px rgba(0, 255, 255, 0.5);
+  background: rgba(0, 255, 255, 0.1) !important;
+  border-color: #0ff !important;
+  color: #0ff !important;
+}

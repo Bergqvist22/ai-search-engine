@@ -10,8 +10,15 @@ main {
   position: relative;
 }
 
-.orb {
-    display: flex;
-    justify-content: center;
-    align-items: center;
+.chat-button-container {
+  height: 100px;
+  width: 100px;
 }
+
+.buttons-container {
+  display: flex;
+  gap: 40px;              /* adds space between buttons */
+  justify-content: center; /* optional: centers them */
+  padding-top: 40px;
+}
+
