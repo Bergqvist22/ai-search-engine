@@ -5,13 +5,9 @@ function Footer() {
      <div className="footer_container">
         <div className="footer_colomn">
             <h3>Contact</h3>
-
-            <li>Address</li>
         </div>
         <div className="footer_colomn">
             <h3>About Us</h3>
-            <li>Company</li>
-
      </div>
      </div>
      <div className="footer_bottom">

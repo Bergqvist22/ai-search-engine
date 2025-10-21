@@ -6,28 +6,26 @@ import './homepage.css';
 
 function Homepage() {
   return (
-    <>
+    <div className="page-container">
       <header>
         <NavBar />
       </header>
 
-
- 
+      <main>
         <div style={{ width: '100%', height: '600px', position: 'relative' }}>
-        <Orb
-          hoverIntensity={0.5}
-          rotateOnHover={true}
-          hue={0}
-          forceHoverState={false}
-        >
-          <InformationBox />
-        </Orb>
-      </div>
-   
-      <footer>
-        <Footer />
-      </footer>
-    </>
+          <Orb
+            hoverIntensity={0.5}
+            rotateOnHover={true}
+            hue={0}
+            forceHoverState={false}
+          >
+            <InformationBox />
+          </Orb>
+        </div>
+      </main>
+
+      <Footer />
+    </div>
   );
 }
 
