@@ -15,11 +15,12 @@
   width: 100%;
 }
 
-.footer_colomn {
+.footer_colomn h3 {
   display: flex;
   flex-direction: column;
   align-items: center;
   gap: 0.5rem;
+  font-family: Impact, Haettenschweiler, 'Arial Narrow', sans-serif;
 }
 
 .footer_bottom {
@@ -27,3 +28,5 @@
   font-size: 0.9rem;
   opacity: 0.8;
 }
+
+ 
