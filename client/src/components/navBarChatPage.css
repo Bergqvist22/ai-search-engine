@@ -1,44 +1,39 @@
-:root {
-    --nav-width: 250px;
+.navbar-wrapper {
+    display: flex;
+    justify-content: flex-start;
+
+    width: 10%;
+    height: 100vh;
+    flex-direction: column;
+    background-color: rgb(31, 29, 29);
+    box-sizing: border-box;
+
 }
 
-.nav-bar-chat-page {
+.logo{
+    padding-top: 60px;
     display: flex;
-    flex-direction: column;
     justify-content: center;
-    align-items: center;
-    gap: 1rem;
-    width: var(--nav-width);
-    height: 100vh;
-    background-color: rgb(32, 30, 30);
-    box-sizing: border-box;
-    background: transparent;
+    
 }
-.nav-bar-chat-page .nav-link, .nav-bar-chat-page a{
-    display: block;
-    width: 100%;
-    padding: 0.5rem, 0.75rem;
-    text-align: center;
-    color: white;
+img {
+    width: 100px;
+    height: 100px;
+}
+
+.paragraph {
+    padding-bottom: 10px;
+    padding-top: 40px;
+    padding-left: 15px;
+    color: rgb(131, 128, 128);
+    font-size: 17px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow', sans-serif;
+}
+a{  padding-left: 20px;
+    padding-bottom: 40px;
+    font-size: 15px;
+    color: rgb(255, 255, 255);
     text-decoration: none;
-    border-radius: 3px;
     font-family: Impact, Haettenschweiler, 'Arial Narrow', sans-serif;  
 
-}
-/* Active link styling */
-.nav-bar-chat-page .nav-link.active, .nav-bar-chat-page a {
-    background-color: rgb(255, 255, 255,0.06);
-}
-@media (max-width: 768px) {
-    .nav-bar-chat-page {
-        height: auto;
-        width: 100%;
-        flex-direction: row;
-        justify-content: space-around;
-      
-    }
-    .nav-bar-chat-page .nav-link, .nav-bar-chat-page a {
-       width: auto;
-       text-align: center;
-    }
 }
