@@ -6,6 +6,7 @@ const Chatpage = () => {
     <div className='chatbox'>
         <Chatbox/>
     </div>
+    </>
   )
 }
 
