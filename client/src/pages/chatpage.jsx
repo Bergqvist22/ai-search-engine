@@ -1,11 +1,9 @@
 import React from 'react'
 import Chatbox from "../components/chatbox";
-import NavBarChatPage from '../components/navBarChatPage';
+import './chatpage.css';
 const Chatpage = () => {
   return (
-    <>
-    <NavBarChatPage/>
-    <div>
+    <div className='chatbox'>
         <Chatbox/>
     </div>
     </>
