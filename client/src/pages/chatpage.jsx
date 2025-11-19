@@ -3,31 +3,24 @@ import Chatbox from "../components/chatbox";
 import NavBarChatPage from "../components/navBarChatPage";
 import "./chatpage.css";
 
+
 const Chatpage = () => {
+  // Remember each message so the list can be rendered by Chatbox.
   const [messages, setMessages] = useState([]);
-  const [input, setInput] = useState("");
 
-  const handleSend = () => {
-    if (!input.trim()) return;
-    setMessages([...messages, { text: input, sender: "user" }]);
-    setInput("");
-  };
-
-  const handleKeyDown = (e) => {
-    if (e.key === "Enter") {
-      e.preventDefault();
-      handleSend();
-    }
+  // Receives a new message from Chatbox and appends it to the list.
+  const handleSend = (text) => {
+    if (!text.trim()) return; // ignore blank messages
+    setMessages((prev) => [...prev, { text, sender: "user" }]);
   };
 
   return (
     <div className="chatbox">
       <NavBarChatPage />
-      <Chatbox
-        input={input}
-        setInput={setInput}
-        onKeyDown={handleKeyDown}
-        messages={messages}
+      {/* Pass down both the messages and the handler so Chatbox can stay focused on UI. */}
+      <Chatbox 
+      handleSend={handleSend} 
+      messages={messages} 
       />
     </div>
   );
