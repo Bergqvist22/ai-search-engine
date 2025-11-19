@@ -4,7 +4,7 @@ import "./chatbox.css";
 // Renders the conversation history and the text field the user types into.
 const Chatbox = ({ messages, handleSend }) => {
 
-  
+
   // Local copy of the current text so we can control the input element.
   const [input, setInput] = useState("");
 
@@ -33,7 +33,6 @@ const Chatbox = ({ messages, handleSend }) => {
         ))}
       </div>
 
-  // Controlled text input: state stays in sync with what the user sees.
         {/* Controlled text input: React state mirrors whatever text is visible. */}
       <input
         type="text"
