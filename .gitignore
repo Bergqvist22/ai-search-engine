@@ -58,3 +58,56 @@ dist/
 # === Optional: Docker (if used) ===
 docker-compose.override.yml
 *.pid
+
+# ---- Python basics ----
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+*.pkl
+*.pickle
+*.log
+
+# ---- Virtual environments (pip/venv/conda) ----
+venv/
+env/
+.venv/
+.env/
+ENV/
+.pip/
+pip-wheel-metadata/
+
+# ---- Build & distribution ----
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+
+# ---- IDE/editor folders ----
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ---- OS files ----
+.DS_Store
+Thumbs.db
+
+# ---- Jupyter ----
+.ipynb_checkpoints/
+
+# ---- Cache ----
+.cache/
+.pytest_cache/
+
+# ---- Local configs ----
+*.env
+*.ini
+*.cfg
+*.toml
+
+# ---- PIP installer files ----
+pip-log.txt
+pip-delete-this-directory.txt
