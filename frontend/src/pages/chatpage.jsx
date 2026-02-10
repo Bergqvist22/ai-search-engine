@@ -28,9 +28,21 @@ try {
   }
 } catch (error) {
   console.error(error.message);
-}}
+}
 
 
+try {
+    const data = await response.json(); 
+} catch (error) {
+    console.error(error)
+}
+    
+console.log("Svar från backend:", data);
+
+   
+setMessages((prev) => [...prev, { text: data.response, sender: "bot" }]);
+
+}
   return (
     <div className="chatbox">
       <NavBarChatPage />
